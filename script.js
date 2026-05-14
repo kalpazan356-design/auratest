@@ -1,5 +1,5 @@
 // ПОСТАВЕТЕ ВАШИЯ CSV ЛИНК МЕЖДУ КАВИЧКИТЕ ОТДОЛУ
-const SHEET_URL = 'https://docs.google.com/spreadsheets/d/1nNEdJ5tBrZjnkdCKs1UZBHP9KAoD23P-_fuuIjA8szs/edit?usp=sharing';
+const SHEET_URL = '';
 
 async function fetchProducts() {
     const container = document.getElementById('product-container');
