@@ -1,0 +1,80 @@
+:root {
+    --primary: #d4af37;
+    --dark: #1a1a1a;
+    --light: #fdfcfb;
+    --text: #444;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--light);
+    color: var(--dark);
+    scroll-behavior: smooth;
+}
+
+/* Navigation */
+.navbar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1rem 10%; background: white; position: fixed;
+    width: 100%; z-index: 1000; box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+.logo { font-family: 'Playfair Display', serif; font-size: 1.8rem; letter-spacing: 2px; }
+
+.nav-links { display: flex; list-style: none; }
+.nav-links li { margin-left: 2rem; }
+.nav-links a { text-decoration: none; color: var(--dark); font-weight: 500; }
+
+/* Hero */
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&q=80&w=1200') center/cover;
+    display: flex; align-items: center; justify-content: center; text-align: center; color: white;
+}
+
+.hero h1 { font-family: 'Playfair Display', serif; font-size: 3.5rem; }
+
+.btn {
+    display: inline-block; margin-top: 2rem; padding: 1rem 2rem;
+    background: var(--primary); color: white; text-decoration: none; border-radius: 50px;
+}
+
+/* Shop Section */
+.shop-section { padding: 5rem 10%; min-height: 500px; }
+.section-title { text-align: center; font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 3rem; }
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2.5rem;
+}
+
+.product-card {
+    background: white; border-radius: 15px; overflow: hidden;
+    transition: 0.3s; border: 1px solid #eee; display: flex; flex-direction: column;
+}
+
+.product-card:hover { transform: translateY(-10px); box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+
+.product-img {
+    height: 300px; background-size: cover; background-position: center;
+    background-color: #f0f0f0;
+}
+
+.product-info { padding: 1.5rem; text-align: center; }
+.category { color: var(--primary); font-size: 0.8rem; font-weight: bold; text-transform: uppercase; }
+.price { font-weight: bold; margin: 10px 0; font-size: 1.2rem; }
+
+.add-to-cart {
+    background: var(--dark); color: white; border: none; padding: 0.8rem;
+    width: 100%; border-radius: 5px; cursor: pointer; transition: 0.3s;
+}
+
+.add-to-cart:hover { background: var(--primary); }
+
+.loader { text-align: center; font-style: italic; color: #888; }
+
+footer { padding: 3rem; background: var(--dark); color: white; text-align: center; margin-top: 5rem; }

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Jewelry | Ръчно изработени гривни</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Playfair+Display:ital,wght@0,400;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">AURA</div>
+        <ul class="nav-links">
+            <li><a href="#home">Начало</a></li>
+            <li><a href="#shop">Каталог</a></li>
+        </ul>
+        <div class="cart-icon">🛒 <span id="cart-count">0</span></div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Елегантност във всяка нишка</h1>
+            <p>Уникални гривни, управлявани директно от облака.</p>
+            <a href="#shop" class="btn">Разгледай каталога</a>
+        </div>
+    </header>
+
+    <section id="shop" class="shop-section">
+        <h2 class="section-title">Нашите Творения</h2>
+        <div id="loader" class="loader">Зареждане на продуктите...</div>
+        <div class="product-grid" id="product-container">
+            <!-- Продуктите ще се заредят тук автоматично -->
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Aura Jewelry. Системата работи с Google Sheets.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
